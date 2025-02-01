@@ -49,13 +49,13 @@
             height: 200px;
             border-radius: 4px;
             object-fit: cover;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
             transition: all 0.4s ease;
         }
 
         .profile-image:hover {
             transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
         }
 
         .profile-info h1 {
@@ -234,7 +234,7 @@
                 flex-wrap: wrap;
                 justify-content: center;
             }
-            
+
             .social-link {
                 font-size: 1.2rem;
                 padding: 0.4rem;
@@ -245,11 +245,11 @@
             .social-links {
                 gap: 1rem;
             }
-            
+
             .social-link span {
                 display: none;
             }
-            
+
             .social-link {
                 font-size: 1.4rem;
                 padding: 0.8rem;
@@ -273,7 +273,7 @@
             justify-content: center;
             backdrop-filter: blur(10px);
             transition: all 0.3s ease;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
             z-index: 100;
         }
 
@@ -285,7 +285,7 @@
             transform: translateY(-3px);
             background: var(--gradient-2);
             color: white;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
         }
 
         @media (max-width: 768px) {
@@ -294,6 +294,56 @@
                 right: 1.5rem;
                 width: 3rem;
                 height: 3rem;
+            }
+        }
+
+        .personal-info {
+            margin-top: 20px;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 8px;
+            border: 1px solid rgba(0, 173, 181, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .personal-info p {
+            margin: 10px 0;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .personal-info p:hover {
+            transform: translateX(5px);
+        }
+
+        .personal-info i {
+            color: var(--accent-color);
+            width: 20px;
+            font-size: 1.1rem;
+        }
+
+        .role {
+            color: var(--accent-color);
+            font-weight: 500;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .personal-info {
+                margin: 15px 0;
+            }
+
+            .profile-section {
+                text-align: center;
+            }
+
+            .personal-info p {
+                justify-content: center;
             }
         }
     </style>
@@ -308,8 +358,13 @@
             <img src="../../assets/img/team/prajeet.jpg" alt="Prajeet Khatri" class="profile-image">
             <div class="profile-info">
                 <h1>Prajeet khatri</h1>
-                <p>Computer Science Student</p>
+                <p class="role">Computer Science Student</p>
                 <p>Chill guy want to explore in this field.</p>
+                <div class="personal-info">
+                    <p><i class="fas fa-phone"></i> +977 9748212381</p>
+                    <p><i class="fas fa-calendar-alt"></i> DOB: 2007/05/23</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Pokhara-11, Fullbari, Nepal</p>
+                </div>
             </div>
         </section>
 
